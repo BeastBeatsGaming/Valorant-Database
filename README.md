@@ -66,7 +66,7 @@ In the `react-app` directory, you can run:
 
 ```
 react-app/
-├── app/                          # Next.js app directory
+├── app/                         # Next.js app directory
 │   ├── page.tsx                 # Homepage
 │   ├── layout.tsx               # Root layout
 │   ├── globals.css              # Global styles
@@ -80,8 +80,8 @@ react-app/
 │       ├── maps/                # Valorant maps
 │       ├── player-cards/        # Player cards
 │       └── weapons/             # Weapons arsenal
-├── components/                   # React components
-│   ├── *-card.tsx              # Card components for different content
+├── components/                  # React components
+│   ├── *-card.tsx               # Card components for different content
 │   ├── app-sidebar.tsx          # Sidebar navigation
 │   ├── nav-*.tsx                # Navigation components
 │   └── ui/                      # Reusable UI primitives
@@ -92,8 +92,8 @@ react-app/
 │       ├── theme-provider.tsx
 │       └── ...
 ├── hooks/                        # Custom React hooks
-│   ├── use-mobile.ts            # Mobile detection
-│   └── use-outside-click.ts     # Click outside handler
+│   ├── use-mobile.ts             # Mobile detection
+│   └── use-outside-click.ts      # Click outside handler
 ├── lib/                          # Utility functions
 │   └── utils.ts
 ├── services/                     # API services
@@ -129,16 +129,6 @@ The project includes a comprehensive UI component library built on Radix UI prim
 - **`eslint.config.mjs`** - ESLint rules
 - **`postcss.config.mjs`** - PostCSS configuration
 
-## 🌐 Deployment
-
-The project is configured for GitHub Pages deployment:
-
-```bash
-npm run deploy
-```
-
-Update the `homepage` field in `package.json` with your repository URL.
-
 ## 📚 Learning Resources
 
 - [Next.js Documentation](https://nextjs.org/docs)
@@ -146,10 +136,6 @@ Update the `homepage` field in `package.json` with your repository URL.
 - [Tailwind CSS Docs](https://tailwindcss.com/docs)
 - [Radix UI Components](https://www.radix-ui.com/docs/primitives/overview/introduction)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
-
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ---
 
