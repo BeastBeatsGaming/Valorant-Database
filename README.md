@@ -1,5 +1,8 @@
 # Valorant Database
 
+<img width="2560" height="1280" alt="one" src="https://github.com/user-attachments/assets/72110a04-b008-43ab-a4f6-683bb0e247a7" />
+
+
 A modern, interactive database application showcasing all of Valorant's in-game content including agents, weapons, buddies, bundles, maps, player cards, and game modes. Built with Next.js, React, and TypeScript with a sleek, dark-mode-first UI.
 
 ## ✨ Features
